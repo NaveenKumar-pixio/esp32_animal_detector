@@ -1,0 +1,45 @@
+﻿# Build artifacts
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.d
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node modules
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Arduino
+build/
+
+# Compiled libraries
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
